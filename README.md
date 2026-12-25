@@ -10,11 +10,20 @@ I start with the business question. I use Python and SQL to make sense of messy 
 
 ## My toolkit
 
-| Focus | Tools and methods |
-| --- | --- |
-| **1. Data analytics** | Python, SQL, pandas, data cleaning, exploratory analysis, and Streamlit dashboards |
-| **2. AI & machine learning** | scikit-learn, XGBoost, FastAPI, Docker, model monitoring, LLMs, LangChain, and RAG |
-| **3. Forecasting** | ARIMA, seasonal baselines, time-series backtesting, and inventory scenario planning |
+Select a badge to open the tool’s documentation or case study.
+
+### Data Analytics
+
+[![Python](https://img.shields.io/static/v1?message=Python&label=&color=306998&style=for-the-badge&logo=python&logoColor=white)](https://docs.python.org/3/) [![SQL](https://img.shields.io/static/v1?message=SQL&label=&color=4169A1&style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/current/tutorial-sql.html) [![pandas](https://img.shields.io/static/v1?message=pandas&label=&color=150458&style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/docs/) [![Streamlit](https://img.shields.io/static/v1?message=Streamlit&label=&color=B91C3A&style=for-the-badge&logo=streamlit&logoColor=white)](https://docs.streamlit.io/)
+
+### AI & Machine Learning
+
+[![scikit-learn](https://img.shields.io/static/v1?message=scikit-learn&label=&color=914700&style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/stable/) [![FastAPI](https://img.shields.io/static/v1?message=FastAPI&label=&color=00766E&style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/) [![Docker](https://img.shields.io/static/v1?message=Docker&label=&color=1261A6&style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/) [![LangChain](https://img.shields.io/static/v1?message=LangChain&label=&color=245D50&style=for-the-badge&logo=langchain&logoColor=white)](https://docs.langchain.com/)
+
+### Forecasting
+
+[![ARIMA](https://img.shields.io/static/v1?message=ARIMA&label=&color=6442A6&style=for-the-badge&logo=python&logoColor=white)](https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html) [![XGBoost](https://img.shields.io/static/v1?message=XGBoost&label=&color=9F4512&style=for-the-badge&logo=python&logoColor=white)](https://xgboost.readthedocs.io/) [![Forecasting case study](https://img.shields.io/static/v1?message=Forecasting%20case%20study&label=&color=4945A0&style=for-the-badge&logo=github&logoColor=white)](https://github.com/mohammadkhan4k/apparel-retail-demand-forecasting)
+
 
 ## Selected work
 
