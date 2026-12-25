@@ -4,9 +4,9 @@
 
 I start with the business question. I use Python and SQL to make sense of messy data, build machine learning tools people can use in production, and test forecasts against what actually happened. At NavSim Technologies, that meant working with live navigation data, building prediction APIs, and making maritime documents easier to search.
 
-- **What I’m building** — An apparel inventory planner that lets you explore how changes in supplier lead time affect suggested orders.
-- **What I’m exploring** — When simple baselines hold up, how model performance changes over time, and how to make those trade-offs clear to decision-makers.
-- **Ask me about** — Turning a business question into an analysis, monitoring production predictions, or building document search with retrieval-augmented generation.
+- **How I work** — Define the decision, check what the data can tell us, and test a simple approach before adding complexity.
+- **What draws me to a problem** — A real question worth answering and a chance to learn something that changes the next decision.
+- **Ask me about** — Turning messy data into a clear recommendation, getting AI and ML models into production, or testing whether a forecast holds up.
 
 ## My toolkit
 
