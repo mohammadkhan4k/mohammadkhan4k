@@ -6,9 +6,15 @@
 
 I start with the business question. I use Python and SQL to make sense of messy data, build machine learning tools people can use in production, and test forecasts against what actually happened. At NavSim Technologies, that meant working with live navigation data, building prediction APIs, and making maritime documents easier to search.
 
-- **How I work** — Define the decision, check what the data can tell us, and test a simple approach before adding complexity.
-- **What draws me to a problem** — A real question worth answering and a chance to learn something that changes the next decision.
-- **Ask me about** — Turning messy data into a clear recommendation, getting AI and ML models into production, or testing whether a forecast holds up.
+## How I work
+
+1. **Choose the decision worth improving.** Who will act on the answer, what would they do differently, and what would count as a better outcome?
+2. **Check what the data can support.** Look for gaps, bias, and useful signals. In retail, a stockout can hide demand even when the sales data looks complete.
+3. **Start with a baseline and test the alternatives.** Compare approaches on unseen data or realistic examples. Check which errors would matter most to the people using the result.
+4. **Make the result usable and measure what happens.** Deliver it as a dashboard, API, or AI tool. Explain its limits and use feedback or production monitoring to decide what to improve next.
+
+**See the approach in practice:** [Try the inventory planning case study](https://github.com/mohammadkhan4k/apparel-retail-demand-forecasting) or ask **“What did you build at NavSim Technologies?”** in [my portfolio chat](https://mohammadsaadkhan.cc/).
+
 
 ## My toolkit
 
