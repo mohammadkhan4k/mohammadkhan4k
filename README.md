@@ -1,36 +1,36 @@
 # Hi, I’m Mohammad Saad Khan 👋
 
-**Data Scientist · Forecasting · Production ML · Applied AI**
+**Data Scientist · Data Analytics · AI & Machine Learning · Forecasting**
 
-I build models and tools for decisions people have to make: how much stock to reorder, how to estimate vessel behaviour when GPS signals are limited, and how to find the right information in a collection of documents.
+I start with the business question. I use Python and SQL to make sense of messy data, build machine learning tools people can use in production, and test forecasts against what actually happened. At NavSim Technologies, that meant working with live navigation data, building prediction APIs, and making maritime documents easier to search.
 
-[Portfolio](https://mohammadsaadkhan.cc/) · [LinkedIn](https://www.linkedin.com/in/mk955/) · [Email](mailto:saadkhan4k@gmail.com)
+- **What I’m building** — An apparel inventory planner that lets you explore how changes in supplier lead time affect suggested orders.
+- **What I’m exploring** — When simple baselines hold up, how model performance changes over time, and how to make those trade-offs clear to decision-makers.
+- **Ask me about** — Turning a business question into an analysis, monitoring production predictions, or building document search with retrieval-augmented generation.
 
-## Start here · Apparel Retail Demand Forecasting
+## My toolkit
 
-**How much should a store reorder if a supplier is late?**
+| Focus | Tools and methods |
+| --- | --- |
+| **1. Data analytics** | Python, SQL, pandas, data cleaning, exploratory analysis, and Streamlit dashboards |
+| **2. AI & machine learning** | scikit-learn, XGBoost, FastAPI, Docker, model monitoring, LLMs, LangChain, and RAG |
+| **3. Forecasting** | ARIMA, seasonal baselines, time-series backtesting, and inventory scenario planning |
 
-I built a Python and Streamlit case study that connects historical sales, forecast backtesting, and replenishment planning. I tested seven methods across three historical windows. A different method led each time, which is why I’d validate a model across several periods before using it for inventory decisions.
+## Selected work
+
+- **[Production ML prediction API](https://mohammadsaadkhan.cc/#projects)** — Built a FastAPI service with input validation and automated checks so other applications could use model predictions.
+- **[Maritime document search](https://mohammadsaadkhan.cc/#projects)** — Built a retrieval workflow that brings relevant source material into the context used to answer questions.
+- **[Apparel Retail Demand Forecasting](https://github.com/mohammadkhan4k/apparel-retail-demand-forecasting)** — Compared seven forecasting methods across three historical windows and built a Streamlit dashboard for exploring replenishment decisions.
 
 <details>
-<summary><strong>What can I explore?</strong></summary>
+<summary><strong>What happened when I compared the forecasting models?</strong></summary>
 
-- Compare the models using the historical backtest results.
-- Walk through the Streamlit dashboard and see how lead-time assumptions affect suggested orders.
-- Read the methodology and data limits. Recorded sales can understate demand during stockouts.
+A different method led in each test window. The project shows the backtests and lets you explore how supplier delays affect suggested orders. It forecasts recorded sales, which can understate demand during stockouts.
 
 </details>
 
-[Explore the project on GitHub](https://github.com/mohammadkhan4k/apparel-retail-demand-forecasting)
+## Let’s connect
 
-## What I build
+I’m open to roles in data analytics, data science, and applied AI. To get a feel for my work, try asking **“What did you build at NavSim Technologies?”** in my portfolio chat.
 
-| Focus | Work | Tools |
-| --- | --- | --- |
-| Forecasting | Time-series backtests and inventory scenarios | Python, pandas, ARIMA, XGBoost, Streamlit |
-| Production ML | Prediction APIs, validation, and monitoring | FastAPI, scikit-learn, SQL, Docker |
-| Applied AI | Document retrieval and answers grounded in source material | LLMs, RAG, LangChain |
-
-## Ask me about my work
-
-Try **“What did you build at NavSim Technologies?”** in [my portfolio chat](https://mohammadsaadkhan.cc/), or reach out about data science, machine learning, and applied AI roles.
+[Portfolio & chat](https://mohammadsaadkhan.cc/) · [LinkedIn](https://www.linkedin.com/in/mk955/) · [Email](mailto:saadkhan4k@gmail.com)
